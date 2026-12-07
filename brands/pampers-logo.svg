@@ -1,0 +1,5 @@
+<svg width="200" height="100" viewBox="0 0 200 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="100" rx="10" fill="#FFFFFF"/>
+  <path d="M100 10c-2.8-4.5-11-3.4-11 2.6 0 4.4 4.9 7.4 11 11.4 6.1-4 11-7 11-11.4 0-6-8.2-7.1-11-2.6z" fill="#FFC72C"/>
+  <text x="100" y="68" text-anchor="middle" font-family="'Trebuchet MS', Arial, sans-serif" font-size="30" font-weight="700" fill="#0090D4">Pampers</text>
+</svg>
