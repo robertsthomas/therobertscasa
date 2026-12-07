@@ -16,7 +16,7 @@ const BrandsSection: React.FC<BrandsSectionProps> = ({ onContactClick }) => {
   const oreo = {
     id: 'oreo',
     name: 'Oreo',
-    logoUrl: 'https://logo.clearbit.com/oreo.com',
+    logoUrl: `${import.meta.env.BASE_URL}brands/oreo-logo.svg`,
     industry: 'Food & Beverage'
   };
   

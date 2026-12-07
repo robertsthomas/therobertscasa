@@ -28,19 +28,19 @@ export const brands: Brand[] = [
   {
     id: 'b5',
     name: 'Dove',
-    logoUrl: 'https://logo.clearbit.com/dove.com',
+    logoUrl: `${import.meta.env.BASE_URL}brands/dove-logo.svg`,
     industry: 'Personal Care'
   },
   {
     id: 'b6',
     name: 'Pampers',
-    logoUrl: 'https://logo.clearbit.com/pampers.com',
+    logoUrl: `${import.meta.env.BASE_URL}brands/pampers-logo.svg`,
     industry: 'Baby Care'
   },
   {
     id: 'b7',
     name: 'Palmolive',
-    logoUrl: 'https://logo.clearbit.com/palmolive.com',
+    logoUrl: `${import.meta.env.BASE_URL}brands/palmolive-logo.svg`,
     industry: 'Home Care'
   },
   {
@@ -64,7 +64,7 @@ export const brands: Brand[] = [
   {
     id: 'b11',
     name: 'Charmin',
-    logoUrl: 'https://logo.clearbit.com/charmin.com',
+    logoUrl: `${import.meta.env.BASE_URL}brands/charmin-logo.svg`,
     industry: 'Home Care'
   },
   {
@@ -76,7 +76,7 @@ export const brands: Brand[] = [
   {
     id: 'b13',
     name: 'Shark',
-    logoUrl: 'https://logo.clearbit.com/sharkclean.com',
+    logoUrl: `${import.meta.env.BASE_URL}brands/shark-logo.svg`,
     industry: 'Home Appliances'
   },
   {
